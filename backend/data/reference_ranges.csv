@@ -1,0 +1,25 @@
+test_name,unit_symbol,min_value,max_value,population_tag,source_reference
+Glucose,mg/dL,70,100,adult_general_fasting,ABIM Laboratory Reference Ranges
+Glucose,mmol/L,3.9,5.6,adult_general_fasting,ABIM Laboratory Reference Ranges
+Hemoglobin,g/dL,13.5,17.5,adult_male,ABIM Laboratory Reference Ranges
+Hemoglobin,g/dL,12.0,15.5,adult_female,ABIM Laboratory Reference Ranges
+Hemoglobin,g/L,135,175,adult_male,ABIM Laboratory Reference Ranges
+Hemoglobin,g/L,120,155,adult_female,ABIM Laboratory Reference Ranges
+Creatinine,mg/dL,0.7,1.3,adult_male,ABIM Laboratory Reference Ranges
+Creatinine,mg/dL,0.6,1.1,adult_female,ABIM Laboratory Reference Ranges
+Hemoglobin A1c,%,4.0,5.6,adult_general,ABIM Laboratory Reference Ranges
+Total Cholesterol,mg/dL,0,200,adult_general_desirable,ACCP Cardiovascular Guidelines
+Total Cholesterol,mmol/L,0,5.2,adult_general_desirable,ACCP Cardiovascular Guidelines
+Thyroid Stimulating Hormone,µU/mL,0.4,4.0,adult_general,ABIM Laboratory Reference Ranges
+Thyroid Stimulating Hormone,mU/L,0.4,4.0,adult_general,ABIM Laboratory Reference Ranges
+Alanine Aminotransferase,U/L,7,56,adult_male,ABIM Laboratory Reference Ranges
+Alanine Aminotransferase,U/L,7,45,adult_female,ABIM Laboratory Reference Ranges
+White Blood Cell Count,K/µL,4.5,11.0,adult_general,ABIM Laboratory Reference Ranges
+White Blood Cell Count,cells/µL,4500,11000,adult_general,ABIM Laboratory Reference Ranges
+Platelet Count,K/µL,150,400,adult_general,ABIM Laboratory Reference Ranges
+Platelet Count,cells/µL,150000,400000,adult_general,ABIM Laboratory Reference Ranges
+Sodium,mEq/L,136,145,adult_general,ABIM Laboratory Reference Ranges
+Sodium,mmol/L,136,145,adult_general,ABIM Laboratory Reference Ranges
+Potassium,mEq/L,3.5,5.0,adult_general,ABIM Laboratory Reference Ranges
+Potassium,mmol/L,3.5,5.0,adult_general,ABIM Laboratory Reference Ranges
+Blood Urea Nitrogen,mg/dL,7,20,adult_general,ABIM Laboratory Reference Ranges

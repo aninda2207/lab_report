@@ -1,0 +1,21 @@
+test_name,unit_symbol,is_base_unit
+Glucose,mg/dL,true
+Glucose,mmol/L,false
+Hemoglobin,g/dL,true
+Hemoglobin,g/L,false
+Creatinine,mg/dL,true
+Hemoglobin A1c,%,true
+Total Cholesterol,mg/dL,true
+Total Cholesterol,mmol/L,false
+Thyroid Stimulating Hormone,µU/mL,true
+Thyroid Stimulating Hormone,mU/L,false
+Alanine Aminotransferase,U/L,true
+White Blood Cell Count,K/µL,true
+White Blood Cell Count,cells/µL,false
+Platelet Count,K/µL,true
+Platelet Count,cells/µL,false
+Sodium,mEq/L,true
+Sodium,mmol/L,false
+Potassium,mEq/L,true
+Potassium,mmol/L,false
+Blood Urea Nitrogen,mg/dL,true

@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Kiro Updates Tracker",
+  "description": "Monitors all file edits made by Kiro and notifies the agent about the changes",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "**/*"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Kiro has made updates to the following files: {{filePaths}}. Review the changes and provide a summary of what was modified."
+  }
+}

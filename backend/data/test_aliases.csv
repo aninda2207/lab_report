@@ -1,0 +1,23 @@
+test_name,alias
+Glucose,FBG
+Glucose,FPG
+Glucose,Blood Sugar
+Glucose,Blood Glucose
+Hemoglobin,Hgb
+Hemoglobin,HGB
+Creatinine,CREAT
+Creatinine,SCr
+Hemoglobin A1c,A1C
+Hemoglobin A1c,Glycated Hemoglobin
+Hemoglobin A1c,Glycohemoglobin
+Total Cholesterol,TC
+Total Cholesterol,Chol
+Thyroid Stimulating Hormone,Thyrotropin
+Alanine Aminotransferase,SGPT
+Alanine Aminotransferase,GPT
+White Blood Cell Count,WBC
+White Blood Cell Count,Leukocyte Count
+Platelet Count,Thrombocyte Count
+Sodium,Na+
+Potassium,K+
+Blood Urea Nitrogen,Urea Nitrogen

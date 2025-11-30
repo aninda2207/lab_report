@@ -1,0 +1,14 @@
+name,symbol,conversion_factor_to_base
+milligrams per deciliter,mg/dL,1.0
+millimoles per liter,mmol/L,1.0
+grams per deciliter,g/dL,1.0
+grams per liter,g/L,0.1
+percent,%,1.0
+microunits per milliliter,µU/mL,1.0
+milliunits per liter,mU/L,1.0
+units per liter,U/L,1.0
+thousand cells per microliter,K/µL,1.0
+cells per microliter,cells/µL,0.001
+million cells per microliter,M/µL,1000.0
+milliequivalents per liter,mEq/L,1.0
+millimoles per liter (electrolytes),mmol/L,1.0

@@ -1,0 +1,10 @@
+Generic single-database configuration for Lab Test Interpreter.
+
+To generate a new migration:
+    alembic revision --autogenerate -m "description of changes"
+
+To apply migrations:
+    alembic upgrade head
+
+To downgrade:
+    alembic downgrade -1

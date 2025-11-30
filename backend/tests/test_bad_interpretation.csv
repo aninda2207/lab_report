@@ -1,0 +1,2 @@
+test_name,category,summary,detailed_text,severity_flag
+Glucose,low,"You have low blood sugar","You should take medication to raise your glucose levels.",warn
